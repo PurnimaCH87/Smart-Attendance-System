@@ -20,7 +20,7 @@ An automated Smart Attendance System built using computer vision, which uses a l
 4. Marks attendance automatically
 
 ## 📂 Files
-- `smart_attendance.ipynb` – Main implementation
+- FRS.ipynb – Main implementation
 
 ## 📌 Future Improvements
 - Add GUI interface
